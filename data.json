@@ -1,6 +1,6 @@
 {
- "updated": 1796096477767,
- "count": 85,
+ "updated": 1796211626550,
+ "count": 86,
  "items": [
   {
    "id": "opentix:2104768412676886528",
@@ -9,7 +9,7 @@
    "kind": "音樂劇",
    "listedAt": 1791777600000,
    "saleStart": 1792036800000,
-   "showStart": 1796124600000,
+   "showStart": 1796211000000,
    "showEnd": 1796217600000,
    "venue": "PLAY HUB 玩・劇 創意基地",
    "priceMin": 589,
@@ -1105,7 +1105,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1794280259240ZhOb8p0YCy.png",
    "url": "https://www.opentix.life/event/2119991593554890753",
    "firstSeen": "2026-11-25",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2108153136375832577",
@@ -1139,7 +1139,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795593982125u3WtlCwJ8X.jpeg",
    "url": "https://www.opentix.life/event/2125501494958161921",
    "firstSeen": "2026-11-26",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2115259153358184449",
@@ -1159,6 +1159,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2118212603954556929",
+   "source": "OPENTIX",
+   "title": "樹德表藝系✕藝管系《幕後傳奇－苦魯人生》中文音樂劇",
+   "kind": "音樂劇",
+   "listedAt": 1796097600000,
+   "saleStart": 1796097600000,
+   "showStart": 1804851000000,
+   "showEnd": 1804926600000,
+   "venue": "大東文化藝術中心",
+   "priceMin": 600,
+   "priceMax": 1800,
+   "image": "https://s3.resource.opentix.life/upload/program/1796017305578SlmyJQmSDq.png",
+   "url": "https://www.opentix.life/event/2118212603954556929",
+   "firstSeen": "2026-12-02",
+   "status": "onsale"
+  },
+  {
    "id": "opentix:2105222131238346753",
    "source": "OPENTIX",
    "title": "2027TIFA 五藝中心《漢都亞的碎片》",
@@ -1173,7 +1190,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/17942821302021mqWqjCHYh.png",
    "url": "https://www.opentix.life/event/2105222131238346753",
    "firstSeen": "2026-11-26",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2117512111295655936",
@@ -1207,7 +1224,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1792640899502BoEC1drhyn.jpeg",
    "url": "https://www.opentix.life/event/2105221141834121217",
    "firstSeen": "2026-11-26",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2119987265943801857",
@@ -1224,7 +1241,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795148518131dWfLbISuhY.jpeg",
    "url": "https://www.opentix.life/event/2119987265943801857",
    "firstSeen": "2026-11-24",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2102718089729351681",
@@ -1241,7 +1258,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793949209837fYZc19L8Tc.png",
    "url": "https://www.opentix.life/event/2102718089729351681",
    "firstSeen": "2026-11-26",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2105511866302377985",
@@ -1258,7 +1275,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795504047449zPVzNBbcQJ.png",
    "url": "https://www.opentix.life/event/2105511866302377985",
    "firstSeen": "2026-11-26",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2105216518364864513",
@@ -1275,7 +1292,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1790757163099cALyEkbsh5.png",
    "url": "https://www.opentix.life/event/2105216518364864513",
    "firstSeen": "2026-11-26",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2105217659840393216",
@@ -1292,7 +1309,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/17907579040641So9UdL6t0.png",
    "url": "https://www.opentix.life/event/2105217659840393216",
    "firstSeen": "2026-11-26",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2120801974132592640",
@@ -1309,7 +1326,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795170506838Bz7HgjcfSn.jpeg",
    "url": "https://www.opentix.life/event/2120801974132592640",
    "firstSeen": "2026-11-24",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2118596951134978049",
@@ -1326,7 +1343,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795145488061FVjJ16NWeN.jpeg",
    "url": "https://www.opentix.life/event/2118596951134978049",
    "firstSeen": "2026-11-24",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2120010986401112065",
