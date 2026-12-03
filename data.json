@@ -1,24 +1,7 @@
 {
- "updated": 1796211626550,
+ "updated": 1796312666437,
  "count": 86,
  "items": [
-  {
-   "id": "opentix:2104768412676886528",
-   "source": "OPENTIX",
-   "title": "【讀劇匯】音樂劇《天選之子PRODUCE 8+9》讀劇音樂會",
-   "kind": "音樂劇",
-   "listedAt": 1791777600000,
-   "saleStart": 1792036800000,
-   "showStart": 1796211000000,
-   "showEnd": 1796217600000,
-   "venue": "PLAY HUB 玩・劇 創意基地",
-   "priceMin": 589,
-   "priceMax": 589,
-   "image": "https://s3.resource.opentix.life/upload/program/179179147724236zHYogUdd.jpeg",
-   "url": "https://www.opentix.life/event/2104768412676886528",
-   "firstSeen": "2026-10-12",
-   "status": "onsale"
-  },
   {
    "id": "opentix:2084175420436328449",
    "source": "OPENTIX",
@@ -26,7 +9,7 @@
    "kind": "舞台劇",
    "listedAt": 1787889600000,
    "saleStart": 1788235200000,
-   "showStart": 1796297400000,
+   "showStart": 1796383800000,
    "showEnd": 1796548800000,
    "venue": "國家戲劇院",
    "priceMin": 600,
@@ -1276,6 +1259,23 @@
    "url": "https://www.opentix.life/event/2105511866302377985",
    "firstSeen": "2026-11-26",
    "status": "onsale"
+  },
+  {
+   "id": "opentix:2125849788414623745",
+   "source": "OPENTIX",
+   "title": "果陀劇場《人生清理員》暖心舞台劇",
+   "kind": "舞台劇",
+   "listedAt": 1796270400000,
+   "saleStart": 1796522400000,
+   "showStart": 1808479800000,
+   "showEnd": 1815294600000,
+   "venue": "臺北市藝文推廣處城市舞台",
+   "priceMin": 500,
+   "priceMax": 3200,
+   "image": "https://s3.resource.opentix.life/upload/program/1795681548589FtkFYFCA8R.jpeg",
+   "url": "https://www.opentix.life/event/2125849788414623745",
+   "firstSeen": "2026-12-03",
+   "status": "upcoming"
   },
   {
    "id": "opentix:2105216518364864513",
