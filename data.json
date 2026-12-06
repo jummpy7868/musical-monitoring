@@ -1,24 +1,7 @@
 {
- "updated": 1796546391315,
+ "updated": 1796591371621,
  "count": 82,
  "items": [
-  {
-   "id": "opentix:2097267213329641473",
-   "source": "OPENTIX",
-   "title": "《生氣王子》親子繪本音樂會",
-   "kind": "舞台劇",
-   "listedAt": 1789531200000,
-   "saleStart": 1789531200000,
-   "showStart": 1796554800000,
-   "showEnd": 1811670300000,
-   "venue": "桃園展演中心展演廳",
-   "priceMin": 600,
-   "priceMax": 1200,
-   "image": "https://s3.resource.opentix.life/upload/program/1789524894941JTLpG4buGd.png",
-   "url": "https://www.opentix.life/event/2097267213329641473",
-   "firstSeen": "2026-09-16",
-   "status": "onsale"
-  },
   {
    "id": "opentix:2107010598838661121",
    "source": "OPENTIX",
@@ -26,7 +9,7 @@
    "kind": "音樂劇",
    "listedAt": 1791777600000,
    "saleStart": 1792036800000,
-   "showStart": 1796556600000,
+   "showStart": 1796643000000,
    "showEnd": 1796649000000,
    "venue": "PLAY HUB 玩・劇 創意基地",
    "priceMin": 800,
@@ -88,23 +71,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2114964102637150209",
-   "source": "OPENTIX",
-   "title": "2026關渡藝術節戲劇學院冬季公演《城堡裡的公主》《梁祝的繼承者們》",
-   "kind": "舞台劇",
-   "listedAt": 1793592000000,
-   "saleStart": 1793160000000,
-   "showStart": 1796988600000,
-   "showEnd": 1797151800000,
-   "venue": "國立臺北藝術大學戲劇廳",
-   "priceMin": 800,
-   "priceMax": 800,
-   "image": "https://s3.resource.opentix.life/upload/program/1793345643717QL4XHS48qj.png",
-   "url": "https://www.opentix.life/event/2114964102637150209",
-   "firstSeen": "2026-11-02",
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2076511977710968833",
    "source": "OPENTIX",
    "title": "音樂劇《跑跑殭丙仁》",
@@ -136,6 +102,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1788485984375CldDIFusYF.jpeg",
    "url": "https://www.opentix.life/event/2095689964381159424",
    "firstSeen": "2026-09-23",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2114964102637150209",
+   "source": "OPENTIX",
+   "title": "2026關渡藝術節戲劇學院冬季公演《城堡裡的公主》《梁祝的繼承者們》",
+   "kind": "舞台劇",
+   "listedAt": 1793592000000,
+   "saleStart": 1793160000000,
+   "showStart": 1796988600000,
+   "showEnd": 1797151800000,
+   "venue": "國立臺北藝術大學戲劇廳",
+   "priceMin": 800,
+   "priceMax": 800,
+   "image": "https://s3.resource.opentix.life/upload/program/1793345643717QL4XHS48qj.png",
+   "url": "https://www.opentix.life/event/2114964102637150209",
+   "firstSeen": "2026-11-02",
    "status": "onsale"
   },
   {
@@ -1295,6 +1278,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2097267213329641473",
+   "source": "OPENTIX",
+   "title": "《生氣王子》親子繪本音樂會",
+   "kind": "舞台劇",
+   "listedAt": 1789531200000,
+   "saleStart": 1789531200000,
+   "showStart": 1811655000000,
+   "showEnd": 1811670300000,
+   "venue": "高雄市文化中心至德堂",
+   "priceMin": 600,
+   "priceMax": 1200,
+   "image": "https://s3.resource.opentix.life/upload/program/1789524894941JTLpG4buGd.png",
+   "url": "https://www.opentix.life/event/2097267213329641473",
+   "firstSeen": "2026-09-16",
+   "status": "onsale"
+  },
+  {
    "id": "opentix:2120024606565634049",
    "source": "OPENTIX",
    "title": "創作社劇團《孃孃狂言》",
@@ -1334,7 +1334,7 @@
    "title": "《一村喜事：光陰的故事》沉浸式辦桌舞台劇",
    "kind": "舞台劇",
    "saleStart": null,
-   "showStart": "2026/12/06",
+   "showStart": "2026/12/11",
    "showEnd": "2026/12/20",
    "venue": "",
    "priceMin": null,
