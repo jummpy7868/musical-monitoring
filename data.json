@@ -1,6 +1,6 @@
 {
- "updated": 1796591371621,
- "count": 82,
+ "updated": 1796636277884,
+ "count": 83,
  "items": [
   {
    "id": "opentix:2107010598838661121",
@@ -71,23 +71,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2076511977710968833",
-   "source": "OPENTIX",
-   "title": "音樂劇《跑跑殭丙仁》",
-   "kind": "音樂劇",
-   "listedAt": 1784246400000,
-   "saleStart": 1784260800000,
-   "showStart": 1796988600000,
-   "showEnd": 1797150600000,
-   "venue": "臺北表演藝術中心 球劇場",
-   "priceMin": 600,
-   "priceMax": 2200,
-   "image": "https://s3.resource.opentix.life/upload/program/1784097511239ZFp5fjDrX5.jpeg",
-   "url": "https://www.opentix.life/event/2076511977710968833",
-   "firstSeen": null,
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2095689964381159424",
    "source": "OPENTIX",
    "title": "國立臺灣大學戲劇學系2026學期製作《BIG LOVE》",
@@ -102,6 +85,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1788485984375CldDIFusYF.jpeg",
    "url": "https://www.opentix.life/event/2095689964381159424",
    "firstSeen": "2026-09-23",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2076511977710968833",
+   "source": "OPENTIX",
+   "title": "音樂劇《跑跑殭丙仁》",
+   "kind": "音樂劇",
+   "listedAt": 1784246400000,
+   "saleStart": 1784260800000,
+   "showStart": 1796988600000,
+   "showEnd": 1797150600000,
+   "venue": "臺北表演藝術中心 球劇場",
+   "priceMin": 600,
+   "priceMax": 2200,
+   "image": "https://s3.resource.opentix.life/upload/program/1784097511239ZFp5fjDrX5.jpeg",
+   "url": "https://www.opentix.life/event/2076511977710968833",
+   "firstSeen": null,
    "status": "onsale"
   },
   {
@@ -248,7 +248,7 @@
    "listedAt": 1783310400000,
    "saleStart": 1783310400000,
    "showStart": 1797057000000,
-   "showEnd": 1800691200000,
+   "showEnd": 1809244800000,
    "venue": "雲林表演廳",
    "priceMin": 600,
    "priceMax": 1800,
@@ -428,23 +428,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2110369335028596737",
-   "source": "OPENTIX",
-   "title": "《吟遊詩人的新唸歌——桃園米倉》",
-   "kind": "舞台劇",
-   "listedAt": 1792728000000,
-   "saleStart": 1792728000000,
-   "showStart": 1797593400000,
-   "showEnd": 1797752400000,
-   "venue": "米倉劇場",
-   "priceMin": 770,
-   "priceMax": 770,
-   "image": "https://s3.resource.opentix.life/upload/program/17920353007000HXK88T6MI.jpeg",
-   "url": "https://www.opentix.life/event/2110369335028596737",
-   "firstSeen": "2026-10-23",
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2105913187410526208",
    "source": "OPENTIX",
    "title": "斜槓青年創作體《那一天我們跟在雞屁股後面尋路》讀劇會",
@@ -459,6 +442,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1791289666892hwchTnoqEW.png",
    "url": "https://www.opentix.life/event/2105913187410526208",
    "firstSeen": "2026-10-07",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2110369335028596737",
+   "source": "OPENTIX",
+   "title": "《吟遊詩人的新唸歌——桃園米倉》",
+   "kind": "舞台劇",
+   "listedAt": 1792728000000,
+   "saleStart": 1792728000000,
+   "showStart": 1797593400000,
+   "showEnd": 1797752400000,
+   "venue": "米倉劇場",
+   "priceMin": 770,
+   "priceMax": 770,
+   "image": "https://s3.resource.opentix.life/upload/program/17920353007000HXK88T6MI.jpeg",
+   "url": "https://www.opentix.life/event/2110369335028596737",
+   "firstSeen": "2026-10-23",
    "status": "onsale"
   },
   {
@@ -1074,6 +1074,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2126123074125385729",
+   "source": "OPENTIX",
+   "title": "國立臺南大學戲劇創作與應用學系116級畢業製作展演組《單身租隊友》",
+   "kind": "舞台劇",
+   "listedAt": 1796616000000,
+   "saleStart": 1796616000000,
+   "showStart": 1805455800000,
+   "showEnd": 1806220800000,
+   "venue": "國立臺南大學榮譽校區D203多功能實驗劇場",
+   "priceMin": 450,
+   "priceMax": 450,
+   "image": "https://s3.resource.opentix.life/upload/program/1795742098263KqmrCzyMT3.jpeg",
+   "url": "https://www.opentix.life/event/2126123074125385729",
+   "firstSeen": "2026-12-07",
+   "status": "onsale"
+  },
+  {
    "id": "opentix:2117512111295655936",
    "source": "OPENTIX",
    "title": "2027同黨劇團《灰男孩》",
@@ -1085,7 +1102,7 @@
    "venue": "臺北表演藝術中心 藍盒子",
    "priceMin": 900,
    "priceMax": 2200,
-   "image": "https://s3.resource.opentix.life/upload/program/1794206300488yVR2YI6v0w.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1796632458772Mj53N4VgVE.jpeg",
    "url": "https://www.opentix.life/event/2117512111295655936",
    "firstSeen": "2026-11-09",
    "status": "onsale"
