@@ -1,5 +1,5 @@
 {
- "updated": 1796698322763,
+ "updated": 1796774297046,
  "count": 82,
  "items": [
   {
@@ -54,23 +54,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2076511977710968833",
-   "source": "OPENTIX",
-   "title": "音樂劇《跑跑殭丙仁》",
-   "kind": "音樂劇",
-   "listedAt": 1784246400000,
-   "saleStart": 1784260800000,
-   "showStart": 1796988600000,
-   "showEnd": 1797150600000,
-   "venue": "臺北表演藝術中心 球劇場",
-   "priceMin": 600,
-   "priceMax": 2200,
-   "image": "https://s3.resource.opentix.life/upload/program/1784097511239ZFp5fjDrX5.jpeg",
-   "url": "https://www.opentix.life/event/2076511977710968833",
-   "firstSeen": null,
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2095689964381159424",
    "source": "OPENTIX",
    "title": "國立臺灣大學戲劇學系2026學期製作《BIG LOVE》",
@@ -102,6 +85,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793345643717QL4XHS48qj.png",
    "url": "https://www.opentix.life/event/2114964102637150209",
    "firstSeen": "2026-11-02",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2076511977710968833",
+   "source": "OPENTIX",
+   "title": "音樂劇《跑跑殭丙仁》",
+   "kind": "音樂劇",
+   "listedAt": 1784246400000,
+   "saleStart": 1784260800000,
+   "showStart": 1796988600000,
+   "showEnd": 1797150600000,
+   "venue": "臺北表演藝術中心 球劇場",
+   "priceMin": 600,
+   "priceMax": 2200,
+   "image": "https://s3.resource.opentix.life/upload/program/1784097511239ZFp5fjDrX5.jpeg",
+   "url": "https://www.opentix.life/event/2076511977710968833",
+   "firstSeen": null,
    "status": "onsale"
   },
   {
@@ -360,6 +360,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2064993947364380673",
+   "source": "OPENTIX",
+   "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
+   "kind": "音樂劇",
+   "listedAt": 1781582400000,
+   "saleStart": 1781668800000,
+   "showStart": 1797661800000,
+   "showEnd": 1797753600000,
+   "venue": "誠品表演廳",
+   "priceMin": 600,
+   "priceMax": 1200,
+   "image": "https://s3.resource.opentix.life/upload/program/1781336018398RIyv3bHAxB.jpeg",
+   "url": "https://www.opentix.life/event/2064993947364380673",
+   "firstSeen": null,
+   "status": "onsale"
+  },
+  {
    "id": "opentix:2009540733916356608",
    "source": "OPENTIX",
    "title": "過渡空間2026年首部劇場作品《過渡》",
@@ -510,23 +527,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795747102891PFGr3dfLum.jpeg",
    "url": "https://www.opentix.life/event/2115664349903020033",
    "firstSeen": "2026-11-06",
-   "status": "onsale"
-  },
-  {
-   "id": "opentix:2064993947364380673",
-   "source": "OPENTIX",
-   "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
-   "kind": "音樂劇",
-   "listedAt": 1781582400000,
-   "saleStart": 1781668800000,
-   "showStart": 1797661800000,
-   "showEnd": 1797753600000,
-   "venue": "誠品表演廳",
-   "priceMin": 600,
-   "priceMax": 1200,
-   "image": "https://s3.resource.opentix.life/upload/program/1781336018398RIyv3bHAxB.jpeg",
-   "url": "https://www.opentix.life/event/2064993947364380673",
-   "firstSeen": null,
    "status": "onsale"
   },
   {
