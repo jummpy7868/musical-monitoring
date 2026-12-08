@@ -1,24 +1,7 @@
 {
- "updated": 1796636277884,
- "count": 83,
+ "updated": 1796698322763,
+ "count": 82,
  "items": [
-  {
-   "id": "opentix:2107010598838661121",
-   "source": "OPENTIX",
-   "title": "【讀劇匯】原創音樂劇《On Air》",
-   "kind": "音樂劇",
-   "listedAt": 1791777600000,
-   "saleStart": 1792036800000,
-   "showStart": 1796643000000,
-   "showEnd": 1796649000000,
-   "venue": "PLAY HUB 玩・劇 創意基地",
-   "priceMin": 800,
-   "priceMax": 800,
-   "image": "https://s3.resource.opentix.life/upload/program/1791193075766rzIKc7YdHZ.png",
-   "url": "https://www.opentix.life/event/2107010598838661121",
-   "firstSeen": "2026-10-12",
-   "status": "onsale"
-  },
   {
    "id": "opentix:2091723887007420417",
    "source": "OPENTIX",
@@ -71,23 +54,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2095689964381159424",
-   "source": "OPENTIX",
-   "title": "國立臺灣大學戲劇學系2026學期製作《BIG LOVE》",
-   "kind": "舞台劇",
-   "listedAt": 1790136000000,
-   "saleStart": 1790136000000,
-   "showStart": 1796988600000,
-   "showEnd": 1797150600000,
-   "venue": "臺灣大學藝文中心遊心劇場",
-   "priceMin": 800,
-   "priceMax": 1200,
-   "image": "https://s3.resource.opentix.life/upload/program/1788485984375CldDIFusYF.jpeg",
-   "url": "https://www.opentix.life/event/2095689964381159424",
-   "firstSeen": "2026-09-23",
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2076511977710968833",
    "source": "OPENTIX",
    "title": "音樂劇《跑跑殭丙仁》",
@@ -102,6 +68,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1784097511239ZFp5fjDrX5.jpeg",
    "url": "https://www.opentix.life/event/2076511977710968833",
    "firstSeen": null,
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2095689964381159424",
+   "source": "OPENTIX",
+   "title": "國立臺灣大學戲劇學系2026學期製作《BIG LOVE》",
+   "kind": "舞台劇",
+   "listedAt": 1790136000000,
+   "saleStart": 1790136000000,
+   "showStart": 1796988600000,
+   "showEnd": 1797150600000,
+   "venue": "臺灣大學藝文中心遊心劇場",
+   "priceMin": 800,
+   "priceMax": 1200,
+   "image": "https://s3.resource.opentix.life/upload/program/1788485984375CldDIFusYF.jpeg",
+   "url": "https://www.opentix.life/event/2095689964381159424",
+   "firstSeen": "2026-09-23",
    "status": "onsale"
   },
   {
@@ -1085,7 +1068,7 @@
    "venue": "國立臺南大學榮譽校區D203多功能實驗劇場",
    "priceMin": 450,
    "priceMax": 450,
-   "image": "https://s3.resource.opentix.life/upload/program/1795742098263KqmrCzyMT3.jpeg",
+   "image": "https://s3.resource.opentix.life/upload/program/1796655342963BtwrK8vNFu.jpeg",
    "url": "https://www.opentix.life/event/2126123074125385729",
    "firstSeen": "2026-12-07",
    "status": "onsale"
