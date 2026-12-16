@@ -1,6 +1,6 @@
 {
- "updated": 1797331247901,
- "count": 79,
+ "updated": 1797402278771,
+ "count": 80,
  "items": [
   {
    "id": "opentix:2105556026520125441",
@@ -902,6 +902,23 @@
    "url": "https://www.opentix.life/event/2105222131238346753",
    "firstSeen": "2026-11-26",
    "status": "onsale"
+  },
+  {
+   "id": "opentix:2130868172757385216",
+   "source": "OPENTIX",
+   "title": "《狗血耽美劇的攻略技巧》音樂劇",
+   "kind": "音樂劇",
+   "listedAt": 1797393600000,
+   "saleStart": 1797480000000,
+   "showStart": 1804851000000,
+   "showEnd": 1806220500000,
+   "venue": "PLAYground 南村劇場．青鳥．有.設計",
+   "priceMin": 1500,
+   "priceMax": 1700,
+   "image": "https://s3.resource.opentix.life/upload/program/17973092471399eiIqer7fq.png",
+   "url": "https://www.opentix.life/event/2130868172757385216",
+   "firstSeen": "2026-12-16",
+   "status": "upcoming"
   },
   {
    "id": "opentix:2128392380097630209",
