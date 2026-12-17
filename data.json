@@ -1,5 +1,5 @@
 {
- "updated": 1797456940921,
+ "updated": 1797490779649,
  "count": 80,
  "items": [
   {
@@ -105,23 +105,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2090640441233874944",
-   "source": "OPENTIX",
-   "title": "不可能在一個晚上演完莎士比亞全集吧?",
-   "kind": "舞台劇",
-   "listedAt": 1788235200000,
-   "saleStart": 1788494400000,
-   "showStart": 1797593400000,
-   "showEnd": 1797756000000,
-   "venue": "水源劇場",
-   "priceMin": 600,
-   "priceMax": 2000,
-   "image": "https://s3.resource.opentix.life/upload/program/1787282939867amnoccqpwN.png",
-   "url": "https://www.opentix.life/event/2090640441233874944",
-   "firstSeen": "2026-09-01",
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2105556026520125441",
    "source": "OPENTIX",
    "title": "【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出",
@@ -136,6 +119,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1791176943926XpxaNMSFxI.jpeg",
    "url": "https://www.opentix.life/event/2105556026520125441",
    "firstSeen": "2026-10-12",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2090640441233874944",
+   "source": "OPENTIX",
+   "title": "不可能在一個晚上演完莎士比亞全集吧?",
+   "kind": "舞台劇",
+   "listedAt": 1788235200000,
+   "saleStart": 1788494400000,
+   "showStart": 1797593400000,
+   "showEnd": 1797756000000,
+   "venue": "水源劇場",
+   "priceMin": 600,
+   "priceMax": 2000,
+   "image": "https://s3.resource.opentix.life/upload/program/1787282939867amnoccqpwN.png",
+   "url": "https://www.opentix.life/event/2090640441233874944",
+   "firstSeen": "2026-09-01",
    "status": "onsale"
   },
   {
@@ -918,7 +918,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/17973092471399eiIqer7fq.png",
    "url": "https://www.opentix.life/event/2130868172757385216",
    "firstSeen": "2026-12-16",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2128392380097630209",
