@@ -1,24 +1,7 @@
 {
- "updated": 1797836480949,
- "count": 66,
+ "updated": 1797888881734,
+ "count": 65,
  "items": [
-  {
-   "id": "opentix:2105853083317858305",
-   "source": "OPENTIX",
-   "title": "【讀劇匯】音樂劇《找死俱樂部》讀劇演出",
-   "kind": "音樂劇",
-   "listedAt": 1791777600000,
-   "saleStart": 1792036800000,
-   "showStart": 1797852600000,
-   "showEnd": 1797861600000,
-   "venue": "PLAY HUB 玩・劇 創意基地",
-   "priceMin": 800,
-   "priceMax": 800,
-   "image": "https://s3.resource.opentix.life/upload/program/1791185633600WWe1sK4Jlp.png",
-   "url": "https://www.opentix.life/event/2105853083317858305",
-   "firstSeen": "2026-10-12",
-   "status": "onsale"
-  },
   {
    "id": "opentix:2054505084713033728",
    "source": "OPENTIX",
