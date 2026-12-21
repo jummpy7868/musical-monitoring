@@ -1,6 +1,6 @@
 {
- "updated": 1797788369386,
- "count": 65,
+ "updated": 1797836480949,
+ "count": 66,
  "items": [
   {
    "id": "opentix:2105853083317858305",
@@ -105,23 +105,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2100541819672694784",
-   "source": "OPENTIX",
-   "title": "《Plaza Suite》好事多磨大飯店",
-   "kind": "舞台劇",
-   "listedAt": 1790395200000,
-   "saleStart": 1790395200000,
-   "showStart": 1798198200000,
-   "showEnd": 1798359000000,
-   "venue": "PLAYground 南村劇場．青鳥．有.設計",
-   "priceMin": 1200,
-   "priceMax": 2000,
-   "image": "https://s3.resource.opentix.life/upload/program/1789642811484j0emkHizdI.jpeg",
-   "url": "https://www.opentix.life/event/2100541819672694784",
-   "firstSeen": "2026-09-26",
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2115633300596482049",
    "source": "OPENTIX",
    "title": "國立臺灣藝術大學日間部戲劇學系百拾参級班級展演《城堡裡的公主》",
@@ -136,6 +119,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793241202280cLxsFanAoB.png",
    "url": "https://www.opentix.life/event/2115633300596482049",
    "firstSeen": "2026-11-19",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2100541819672694784",
+   "source": "OPENTIX",
+   "title": "《Plaza Suite》好事多磨大飯店",
+   "kind": "舞台劇",
+   "listedAt": 1790395200000,
+   "saleStart": 1790395200000,
+   "showStart": 1798198200000,
+   "showEnd": 1798359000000,
+   "venue": "PLAYground 南村劇場．青鳥．有.設計",
+   "priceMin": 1200,
+   "priceMax": 2000,
+   "image": "https://s3.resource.opentix.life/upload/program/1789642811484j0emkHizdI.jpeg",
+   "url": "https://www.opentix.life/event/2100541819672694784",
+   "firstSeen": "2026-09-26",
    "status": "onsale"
   },
   {
@@ -615,6 +615,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2132750743720079361",
+   "source": "OPENTIX",
+   "title": "臺日志怪偶戲《蓬萊歸舟》",
+   "kind": "舞台劇",
+   "listedAt": 1797825600000,
+   "saleStart": 1797825600000,
+   "showStart": 1804851000000,
+   "showEnd": 1804923000000,
+   "venue": "牯嶺街小劇場一樓實驗劇場",
+   "priceMin": 500,
+   "priceMax": 500,
+   "image": "https://s3.resource.opentix.life/upload/program/1797321013156pftcCToELV.png",
+   "url": "https://www.opentix.life/event/2132750743720079361",
+   "firstSeen": "2026-12-21",
+   "status": "onsale"
+  },
+  {
    "id": "opentix:2118212603954556929",
    "source": "OPENTIX",
    "title": "樹德表藝系✕藝管系《幕後傳奇－苦魯人生》中文音樂劇",
@@ -833,7 +850,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1796111656069hd1BWM0HYx.jpeg",
    "url": "https://www.opentix.life/event/2120101429201674241",
    "firstSeen": "2026-12-14",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2102718089729351681",
