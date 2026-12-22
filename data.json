@@ -1,5 +1,5 @@
 {
- "updated": 1797924359780,
+ "updated": 1797969085609,
  "count": 66,
  "items": [
   {
@@ -9,7 +9,7 @@
    "kind": "舞台劇",
    "listedAt": 1782691200000,
    "saleStart": 1783054800000,
-   "showStart": 1797939000000,
+   "showStart": 1798025400000,
    "showEnd": 1801387800000,
    "venue": "國家戲劇院",
    "priceMin": 1800,
@@ -88,23 +88,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2115633300596482049",
-   "source": "OPENTIX",
-   "title": "國立臺灣藝術大學日間部戲劇學系百拾参級班級展演《城堡裡的公主》",
-   "kind": "舞台劇",
-   "listedAt": 1795050000000,
-   "saleStart": 1795050000000,
-   "showStart": 1798198200000,
-   "showEnd": 1798360500000,
-   "venue": "國立臺灣藝術大學實驗劇場（八角廳）",
-   "priceMin": 600,
-   "priceMax": 600,
-   "image": "https://s3.resource.opentix.life/upload/program/1793241202280cLxsFanAoB.png",
-   "url": "https://www.opentix.life/event/2115633300596482049",
-   "firstSeen": "2026-11-19",
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2100541819672694784",
    "source": "OPENTIX",
    "title": "《Plaza Suite》好事多磨大飯店",
@@ -119,6 +102,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1789642811484j0emkHizdI.jpeg",
    "url": "https://www.opentix.life/event/2100541819672694784",
    "firstSeen": "2026-09-26",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2115633300596482049",
+   "source": "OPENTIX",
+   "title": "國立臺灣藝術大學日間部戲劇學系百拾参級班級展演《城堡裡的公主》",
+   "kind": "舞台劇",
+   "listedAt": 1795050000000,
+   "saleStart": 1795050000000,
+   "showStart": 1798198200000,
+   "showEnd": 1798360500000,
+   "venue": "國立臺灣藝術大學實驗劇場（八角廳）",
+   "priceMin": 600,
+   "priceMax": 600,
+   "image": "https://s3.resource.opentix.life/upload/program/1793241202280cLxsFanAoB.png",
+   "url": "https://www.opentix.life/event/2115633300596482049",
+   "firstSeen": "2026-11-19",
    "status": "onsale"
   },
   {
