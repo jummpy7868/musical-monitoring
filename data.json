@@ -1,6 +1,6 @@
 {
- "updated": 1797888881734,
- "count": 65,
+ "updated": 1797924359780,
+ "count": 66,
  "items": [
   {
    "id": "opentix:2054505084713033728",
@@ -598,6 +598,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2130480989465182209",
+   "source": "OPENTIX",
+   "title": "娜麓灣樂舞劇團《paqeneqenetju aken 記得我》",
+   "kind": "舞台劇",
+   "listedAt": 1797912000000,
+   "saleStart": 1797912000000,
+   "showStart": 1804314600000,
+   "showEnd": 1804318200000,
+   "venue": "臺灣戲曲中心大表演廳",
+   "priceMin": 0,
+   "priceMax": 0,
+   "image": "https://s3.resource.opentix.life/upload/program/1796894963591ZP4nSRjG3n.png",
+   "url": "https://www.opentix.life/event/2130480989465182209",
+   "firstSeen": "2026-12-22",
+   "status": "onsale"
+  },
+  {
    "id": "opentix:2132750743720079361",
    "source": "OPENTIX",
    "title": "臺日志怪偶戲《蓬萊歸舟》",
@@ -1040,22 +1057,6 @@
    "status": "onsale"
   },
   {
-   "id": "udn:P1I1M7GN",
-   "source": "udn售票網",
-   "title": "《莊子兵法》VR劇場",
-   "kind": "舞台劇",
-   "saleStart": null,
-   "showStart": "2026/12/24",
-   "showEnd": "2027/02/21",
-   "venue": "",
-   "priceMin": null,
-   "priceMax": null,
-   "image": "",
-   "url": "https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I1M7GN",
-   "firstSeen": "2026-11-13",
-   "status": "onsale"
-  },
-  {
    "id": "udn:P0YXZMT5",
    "source": "udn售票網",
    "title": "王偉忠監製舞台劇《明星養老院》",
@@ -1085,6 +1086,22 @@
    "image": "",
    "url": "https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P185ZP45",
    "firstSeen": null,
+   "status": "onsale"
+  },
+  {
+   "id": "udn:P1I1M7GN",
+   "source": "udn售票網",
+   "title": "《莊子兵法》VR劇場",
+   "kind": "舞台劇",
+   "saleStart": null,
+   "showStart": "2026/12/31",
+   "showEnd": "2027/02/21",
+   "venue": "",
+   "priceMin": null,
+   "priceMax": null,
+   "image": "",
+   "url": "https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I1M7GN",
+   "firstSeen": "2026-11-13",
    "status": "onsale"
   },
   {
