@@ -1,24 +1,7 @@
 {
- "updated": 1798009099968,
+ "updated": 1798054211591,
  "count": 66,
  "items": [
-  {
-   "id": "opentix:2054505084713033728",
-   "source": "OPENTIX",
-   "title": "《神隱少女》舞台劇",
-   "kind": "舞台劇",
-   "listedAt": 1782691200000,
-   "saleStart": 1783054800000,
-   "showStart": 1798025400000,
-   "showEnd": 1801387800000,
-   "venue": "國家戲劇院",
-   "priceMin": 1800,
-   "priceMax": 10000,
-   "image": "https://s3.resource.opentix.life/upload/program/1782291487012RQ2fTlTn5J.jpeg",
-   "url": "https://www.opentix.life/event/2054505084713033728",
-   "firstSeen": null,
-   "status": "onsale"
-  },
   {
    "id": "opentix:2105961360965922817",
    "source": "OPENTIX",
@@ -34,6 +17,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1791235139460gRlfBZVSBt.png",
    "url": "https://www.opentix.life/event/2105961360965922817",
    "firstSeen": "2026-10-12",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2054505084713033728",
+   "source": "OPENTIX",
+   "title": "《神隱少女》舞台劇",
+   "kind": "舞台劇",
+   "listedAt": 1782691200000,
+   "saleStart": 1783054800000,
+   "showStart": 1798111800000,
+   "showEnd": 1801387800000,
+   "venue": "國家戲劇院",
+   "priceMin": 1800,
+   "priceMax": 10000,
+   "image": "https://s3.resource.opentix.life/upload/program/1782291487012RQ2fTlTn5J.jpeg",
+   "url": "https://www.opentix.life/event/2054505084713033728",
+   "firstSeen": null,
    "status": "onsale"
   },
   {
