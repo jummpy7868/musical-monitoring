@@ -1,24 +1,7 @@
 {
- "updated": 1798307878437,
- "count": 71,
+ "updated": 1798354613254,
+ "count": 69,
  "items": [
-  {
-   "id": "opentix:2100923426582679553",
-   "source": "OPENTIX",
-   "title": "《西門町一番地》2026年末歡樂場",
-   "kind": "舞台劇",
-   "listedAt": 1790308800000,
-   "saleStart": 1790308800000,
-   "showStart": 1798345800000,
-   "showEnd": 1799413800000,
-   "venue": "西門紅樓二樓劇場",
-   "priceMin": 2000,
-   "priceMax": 3500,
-   "image": "https://s3.resource.opentix.life/upload/program/1789733839651usLoiwOOO9.jpeg",
-   "url": "https://www.opentix.life/event/2100923426582679553",
-   "firstSeen": "2026-09-25",
-   "status": "onsale"
-  },
   {
    "id": "opentix:2101876354656706560",
    "source": "OPENTIX",
@@ -54,23 +37,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2100541819672694784",
-   "source": "OPENTIX",
-   "title": "《Plaza Suite》好事多磨大飯店",
-   "kind": "舞台劇",
-   "listedAt": 1790395200000,
-   "saleStart": 1790395200000,
-   "showStart": 1798353000000,
-   "showEnd": 1798359000000,
-   "venue": "PLAYground 南村劇場．青鳥．有.設計",
-   "priceMin": 1200,
-   "priceMax": 2000,
-   "image": "https://s3.resource.opentix.life/upload/program/1789642811484j0emkHizdI.jpeg",
-   "url": "https://www.opentix.life/event/2100541819672694784",
-   "firstSeen": "2026-09-26",
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2115633300596482049",
    "source": "OPENTIX",
    "title": "國立臺灣藝術大學日間部戲劇學系百拾参級班級展演《城堡裡的公主》",
@@ -85,6 +51,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793241202280cLxsFanAoB.png",
    "url": "https://www.opentix.life/event/2115633300596482049",
    "firstSeen": "2026-11-19",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2100541819672694784",
+   "source": "OPENTIX",
+   "title": "《Plaza Suite》好事多磨大飯店",
+   "kind": "舞台劇",
+   "listedAt": 1790395200000,
+   "saleStart": 1790395200000,
+   "showStart": 1798353000000,
+   "showEnd": 1798359000000,
+   "venue": "PLAYground 南村劇場．青鳥．有.設計",
+   "priceMin": 1200,
+   "priceMax": 2000,
+   "image": "https://s3.resource.opentix.life/upload/program/1789642811484j0emkHizdI.jpeg",
+   "url": "https://www.opentix.life/event/2100541819672694784",
+   "firstSeen": "2026-09-26",
    "status": "onsale"
   },
   {
@@ -119,6 +102,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1782291487012RQ2fTlTn5J.jpeg",
    "url": "https://www.opentix.life/event/2054505084713033728",
    "firstSeen": null,
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2100923426582679553",
+   "source": "OPENTIX",
+   "title": "《西門町一番地》2026年末歡樂場",
+   "kind": "舞台劇",
+   "listedAt": 1790308800000,
+   "saleStart": 1790308800000,
+   "showStart": 1798727400000,
+   "showEnd": 1799413800000,
+   "venue": "西門紅樓二樓劇場",
+   "priceMin": 2000,
+   "priceMax": 3500,
+   "image": "https://s3.resource.opentix.life/upload/program/1789733839651usLoiwOOO9.jpeg",
+   "url": "https://www.opentix.life/event/2100923426582679553",
+   "firstSeen": "2026-09-25",
    "status": "onsale"
   },
   {
@@ -819,23 +819,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2127319771244560385",
-   "source": "OPENTIX",
-   "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
-   "kind": "舞台劇",
-   "listedAt": 1798171200000,
-   "saleStart": 1799035200000,
-   "showStart": 1807875000000,
-   "showEnd": 1808034000000,
-   "venue": "臺北表演藝術中心 藍盒子",
-   "priceMin": 1200,
-   "priceMax": 1200,
-   "image": "https://s3.resource.opentix.life/upload/program/1797848155954b3iZzGtGZC.jpeg",
-   "url": "https://www.opentix.life/event/2127319771244560385",
-   "firstSeen": "2026-12-25",
-   "status": "upcoming"
-  },
-  {
    "id": "opentix:2119987265943801857",
    "source": "OPENTIX",
    "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
@@ -851,6 +834,23 @@
    "url": "https://www.opentix.life/event/2119987265943801857",
    "firstSeen": "2026-11-24",
    "status": "onsale"
+  },
+  {
+   "id": "opentix:2127319771244560385",
+   "source": "OPENTIX",
+   "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
+   "kind": "舞台劇",
+   "listedAt": 1798171200000,
+   "saleStart": 1799035200000,
+   "showStart": 1807875000000,
+   "showEnd": 1808034000000,
+   "venue": "臺北表演藝術中心 藍盒子",
+   "priceMin": 1200,
+   "priceMax": 1200,
+   "image": "https://s3.resource.opentix.life/upload/program/1797848155954b3iZzGtGZC.jpeg",
+   "url": "https://www.opentix.life/event/2127319771244560385",
+   "firstSeen": "2026-12-25",
+   "status": "upcoming"
   },
   {
    "id": "opentix:2123336407426465793",
@@ -1139,38 +1139,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1789381707402hWr24ASQWM.jpeg",
    "url": "https://www.opentix.life/event/2099314057961340929",
    "firstSeen": "2026-11-27",
-   "status": "onsale"
-  },
-  {
-   "id": "udn:P0YXZMT5",
-   "source": "udn售票網",
-   "title": "王偉忠監製舞台劇《明星養老院》",
-   "kind": "舞台劇",
-   "saleStart": null,
-   "showStart": "2026/12/27",
-   "showEnd": "2026/12/27",
-   "venue": "",
-   "priceMin": null,
-   "priceMax": null,
-   "image": "",
-   "url": "https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0YXZMT5",
-   "firstSeen": "2026-09-06",
-   "status": "onsale"
-  },
-  {
-   "id": "udn:P185ZP45",
-   "source": "udn售票網",
-   "title": "會演是英雄2之《英雄所賤略同》",
-   "kind": "舞台劇",
-   "saleStart": null,
-   "showStart": "2026/12/27",
-   "showEnd": "2026/12/27",
-   "venue": "",
-   "priceMin": null,
-   "priceMax": null,
-   "image": "",
-   "url": "https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P185ZP45",
-   "firstSeen": null,
    "status": "onsale"
   },
   {
