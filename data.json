@@ -1,6 +1,6 @@
 {
- "updated": 1798395831926,
- "count": 65,
+ "updated": 1798444412944,
+ "count": 66,
  "items": [
   {
    "id": "opentix:2054505084713033728",
@@ -513,6 +513,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2130959363943415809",
+   "source": "OPENTIX",
+   "title": "沉浸式劇場《士林YES！》2027熱鬧加演",
+   "kind": "舞台劇",
+   "listedAt": 1798430400000,
+   "saleStart": 1798430400000,
+   "showStart": 1804246200000,
+   "showEnd": 1805005200000,
+   "venue": "臺北表演藝術中心 藍盒子",
+   "priceMin": 1500,
+   "priceMax": 3500,
+   "image": "https://s3.resource.opentix.life/upload/program/1797902165710gHrpZdHfOZ.jpeg",
+   "url": "https://www.opentix.life/event/2130959363943415809",
+   "firstSeen": "2026-12-28",
+   "status": "onsale"
+  },
+  {
    "id": "opentix:2130480989465182209",
    "source": "OPENTIX",
    "title": "娜麓灣樂舞劇團《paqeneqenetju aken 記得我》",
@@ -751,23 +768,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2127319771244560385",
-   "source": "OPENTIX",
-   "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
-   "kind": "舞台劇",
-   "listedAt": 1798171200000,
-   "saleStart": 1799035200000,
-   "showStart": 1807875000000,
-   "showEnd": 1808034000000,
-   "venue": "臺北表演藝術中心 藍盒子",
-   "priceMin": 1200,
-   "priceMax": 1200,
-   "image": "https://s3.resource.opentix.life/upload/program/1797848155954b3iZzGtGZC.jpeg",
-   "url": "https://www.opentix.life/event/2127319771244560385",
-   "firstSeen": "2026-12-25",
-   "status": "upcoming"
-  },
-  {
    "id": "opentix:2119987265943801857",
    "source": "OPENTIX",
    "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
@@ -783,6 +783,23 @@
    "url": "https://www.opentix.life/event/2119987265943801857",
    "firstSeen": "2026-11-24",
    "status": "onsale"
+  },
+  {
+   "id": "opentix:2127319771244560385",
+   "source": "OPENTIX",
+   "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
+   "kind": "舞台劇",
+   "listedAt": 1798171200000,
+   "saleStart": 1799035200000,
+   "showStart": 1807875000000,
+   "showEnd": 1808034000000,
+   "venue": "臺北表演藝術中心 藍盒子",
+   "priceMin": 1200,
+   "priceMax": 1200,
+   "image": "https://s3.resource.opentix.life/upload/program/1797848155954b3iZzGtGZC.jpeg",
+   "url": "https://www.opentix.life/event/2127319771244560385",
+   "firstSeen": "2026-12-25",
+   "status": "upcoming"
   },
   {
    "id": "opentix:2123336407426465793",
