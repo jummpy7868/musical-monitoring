@@ -1,6 +1,6 @@
 {
- "updated": 1798499784961,
- "count": 66,
+ "updated": 1798531133320,
+ "count": 67,
  "items": [
   {
    "id": "opentix:2054505084713033728",
@@ -510,6 +510,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1794474124336iHeYair42J.png",
    "url": "https://www.opentix.life/event/2115259153358184449",
    "firstSeen": "2026-10-31",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2135624097130651648",
+   "source": "OPENTIX",
+   "title": "國立中山大學劇場藝術學系116級畢業製作《鯽魚》",
+   "kind": "舞台劇",
+   "listedAt": 1798516800000,
+   "saleStart": 1798516800000,
+   "showStart": 1804244400000,
+   "showEnd": 1804405500000,
+   "venue": "駁二正港小劇場",
+   "priceMin": 480,
+   "priceMax": 1000,
+   "image": "https://s3.resource.opentix.life/upload/program/1798007258152C54dKI80nE.jpeg",
+   "url": "https://www.opentix.life/event/2135624097130651648",
+   "firstSeen": "2026-12-29",
    "status": "onsale"
   },
   {
