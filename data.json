@@ -1,6 +1,6 @@
 {
- "updated": 1798576852992,
- "count": 67,
+ "updated": 1798616726177,
+ "count": 70,
  "items": [
   {
    "id": "opentix:2059243467760234496",
@@ -394,6 +394,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2135981515854946305",
+   "source": "OPENTIX",
+   "title": "《少年的頭家》音樂劇場",
+   "kind": "音樂劇",
+   "listedAt": 1798603200000,
+   "saleStart": 1798689600000,
+   "showStart": 1801276200000,
+   "showEnd": 1801294800000,
+   "venue": "臺中市葫蘆墩文化中心演奏廳",
+   "priceMin": 300,
+   "priceMax": 800,
+   "image": "https://s3.resource.opentix.life/upload/program/1798092937606nbK0twscrX.jpeg",
+   "url": "https://www.opentix.life/event/2135981515854946305",
+   "firstSeen": "2026-12-30",
+   "status": "upcoming"
+  },
+  {
    "id": "opentix:2119991593554890753",
    "source": "OPENTIX",
    "title": "近乎正常 - 英國音樂劇現場",
@@ -527,6 +544,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1798007258152C54dKI80nE.jpeg",
    "url": "https://www.opentix.life/event/2135624097130651648",
    "firstSeen": "2026-12-29",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2128302988364857344",
+   "source": "OPENTIX",
+   "title": "Sing a Solo—《酒精，精神病的精》",
+   "kind": "舞台劇",
+   "listedAt": 1798599600000,
+   "saleStart": 1798603200000,
+   "showStart": 1804246200000,
+   "showEnd": 1804406400000,
+   "venue": "水源劇場",
+   "priceMin": 1599,
+   "priceMax": 2499,
+   "image": "https://s3.resource.opentix.life/upload/program/1798374960880RUkBOiltym.jpeg",
+   "url": "https://www.opentix.life/event/2128302988364857344",
+   "firstSeen": "2026-12-30",
    "status": "onsale"
   },
   {
@@ -768,6 +802,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2133109230077059073",
+   "source": "OPENTIX",
+   "title": "Mr. Yes 小丑劇團《愚公移山》",
+   "kind": "舞台劇",
+   "listedAt": 1798603200000,
+   "saleStart": 1799208000000,
+   "showStart": 1807270200000,
+   "showEnd": 1807428600000,
+   "venue": "文山劇場",
+   "priceMin": 200,
+   "priceMax": 200,
+   "image": "https://s3.resource.opentix.life/upload/program/1797407786163YEKpvk7iaR.jpeg",
+   "url": "https://www.opentix.life/event/2133109230077059073",
+   "firstSeen": "2026-12-30",
+   "status": "upcoming"
+  },
+  {
    "id": "opentix:2128784466206797825",
    "source": "OPENTIX",
    "title": "島嶼解離首部曲《搞丟了！》",
@@ -782,6 +833,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1796376685323hpZZDXWMaq.png",
    "url": "https://www.opentix.life/event/2128784466206797825",
    "firstSeen": "2026-12-14",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2119987265943801857",
+   "source": "OPENTIX",
+   "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
+   "kind": "舞台劇",
+   "listedAt": 1795492800000,
+   "saleStart": 1796097600000,
+   "showStart": 1807875000000,
+   "showEnd": 1808035200000,
+   "venue": "臺中國家歌劇院中劇院",
+   "priceMin": 600,
+   "priceMax": 1500,
+   "image": "https://s3.resource.opentix.life/upload/program/1795148518131dWfLbISuhY.jpeg",
+   "url": "https://www.opentix.life/event/2119987265943801857",
+   "firstSeen": "2026-11-24",
    "status": "onsale"
   },
   {
@@ -800,23 +868,6 @@
    "url": "https://www.opentix.life/event/2127319771244560385",
    "firstSeen": "2026-12-25",
    "status": "upcoming"
-  },
-  {
-   "id": "opentix:2119987265943801857",
-   "source": "OPENTIX",
-   "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
-   "kind": "舞台劇",
-   "listedAt": 1795492800000,
-   "saleStart": 1796097600000,
-   "showStart": 1807875000000,
-   "showEnd": 1808035200000,
-   "venue": "臺中國家歌劇院中劇院",
-   "priceMin": 600,
-   "priceMax": 1500,
-   "image": "https://s3.resource.opentix.life/upload/program/1795148518131dWfLbISuhY.jpeg",
-   "url": "https://www.opentix.life/event/2119987265943801857",
-   "firstSeen": "2026-11-24",
-   "status": "onsale"
   },
   {
    "id": "opentix:2123336407426465793",
