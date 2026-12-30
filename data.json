@@ -1,24 +1,7 @@
 {
- "updated": 1798616726177,
+ "updated": 1798661278485,
  "count": 70,
  "items": [
-  {
-   "id": "opentix:2059243467760234496",
-   "source": "OPENTIX",
-   "title": "音樂劇《三個不結婚的女人》",
-   "kind": "音樂劇",
-   "listedAt": 1781496000000,
-   "saleStart": 1781582400000,
-   "showStart": 1798630200000,
-   "showEnd": 1799570400000,
-   "venue": "臺北市藝文推廣處城市舞台",
-   "priceMin": 800,
-   "priceMax": 2600,
-   "image": "https://s3.resource.opentix.life/upload/program/1779796355016r2Wg7o5A0V.jpeg",
-   "url": "https://www.opentix.life/event/2059243467760234496",
-   "firstSeen": null,
-   "status": "onsale"
-  },
   {
    "id": "opentix:2054505084713033728",
    "source": "OPENTIX",
@@ -26,7 +9,7 @@
    "kind": "舞台劇",
    "listedAt": 1782691200000,
    "saleStart": 1783054800000,
-   "showStart": 1798630200000,
+   "showStart": 1798716600000,
    "showEnd": 1801387800000,
    "venue": "國家戲劇院",
    "priceMin": 1800,
@@ -51,6 +34,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1789733839651usLoiwOOO9.jpeg",
    "url": "https://www.opentix.life/event/2100923426582679553",
    "firstSeen": "2026-09-25",
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2059243467760234496",
+   "source": "OPENTIX",
+   "title": "音樂劇《三個不結婚的女人》",
+   "kind": "音樂劇",
+   "listedAt": 1781496000000,
+   "saleStart": 1781582400000,
+   "showStart": 1798871400000,
+   "showEnd": 1799570400000,
+   "venue": "臺北市藝文推廣處城市舞台",
+   "priceMin": 800,
+   "priceMax": 2600,
+   "image": "https://s3.resource.opentix.life/upload/program/1779796355016r2Wg7o5A0V.jpeg",
+   "url": "https://www.opentix.life/event/2059243467760234496",
+   "firstSeen": null,
    "status": "onsale"
   },
   {
