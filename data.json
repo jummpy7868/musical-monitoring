@@ -1,6 +1,6 @@
 {
- "updated": 1798661278485,
- "count": 70,
+ "updated": 1798703291036,
+ "count": 71,
  "items": [
   {
    "id": "opentix:2054505084713033728",
@@ -408,7 +408,7 @@
    "image": "https://s3.resource.opentix.life/upload/program/1798092937606nbK0twscrX.jpeg",
    "url": "https://www.opentix.life/event/2135981515854946305",
    "firstSeen": "2026-12-30",
-   "status": "upcoming"
+   "status": "onsale"
   },
   {
    "id": "opentix:2119991593554890753",
@@ -1071,6 +1071,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1797817697005Qd7odvsBG8.jpeg",
    "url": "https://www.opentix.life/event/2127663325221154817",
    "firstSeen": "2026-12-25",
+   "status": "upcoming"
+  },
+  {
+   "id": "opentix:2133494625814052865",
+   "source": "OPENTIX",
+   "title": "《有你的所在》人間條件音樂劇",
+   "kind": "音樂劇",
+   "listedAt": 1798689600000,
+   "saleStart": 1799035200000,
+   "showStart": 1811572200000,
+   "showEnd": 1814692800000,
+   "venue": "衛武營國家藝術文化中心歌劇院",
+   "priceMin": 800,
+   "priceMax": 5000,
+   "image": "https://s3.resource.opentix.life/upload/program/1798517609685yypDGRqHJc.jpeg",
+   "url": "https://www.opentix.life/event/2133494625814052865",
+   "firstSeen": "2026-12-31",
    "status": "upcoming"
   },
   {
