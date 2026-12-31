@@ -1,6 +1,6 @@
 {
- "updated": 1798703291036,
- "count": 71,
+ "updated": 1798748867329,
+ "count": 72,
  "items": [
   {
    "id": "opentix:2054505084713033728",
@@ -9,7 +9,7 @@
    "kind": "舞台劇",
    "listedAt": 1782691200000,
    "saleStart": 1783054800000,
-   "showStart": 1798716600000,
+   "showStart": 1798785000000,
    "showEnd": 1801387800000,
    "venue": "國家戲劇院",
    "priceMin": 1800,
@@ -26,7 +26,7 @@
    "kind": "舞台劇",
    "listedAt": 1790308800000,
    "saleStart": 1790308800000,
-   "showStart": 1798727400000,
+   "showStart": 1798797600000,
    "showEnd": 1799413800000,
    "venue": "西門紅樓二樓劇場",
    "priceMin": 2000,
@@ -785,6 +785,23 @@
    "status": "onsale"
   },
   {
+   "id": "opentix:2137435978225389568",
+   "source": "OPENTIX",
+   "title": "誠品親子音樂劇場《嗶啵！外星人來襲！》",
+   "kind": "音樂劇",
+   "listedAt": 1798689600000,
+   "saleStart": 1799035200000,
+   "showStart": 1806114600000,
+   "showEnd": 1806220800000,
+   "venue": "誠品表演廳",
+   "priceMin": 700,
+   "priceMax": 1300,
+   "image": "https://s3.resource.opentix.life/upload/program/1798544799416H7XGdtD4X3.jpeg",
+   "url": "https://www.opentix.life/event/2137435978225389568",
+   "firstSeen": "2027-01-01",
+   "status": "upcoming"
+  },
+  {
    "id": "opentix:2105221141834121217",
    "source": "OPENTIX",
    "title": "2027TIFA 四把椅子劇團《三月的某五天》",
@@ -836,23 +853,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2119987265943801857",
-   "source": "OPENTIX",
-   "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
-   "kind": "舞台劇",
-   "listedAt": 1795492800000,
-   "saleStart": 1796097600000,
-   "showStart": 1807875000000,
-   "showEnd": 1808035200000,
-   "venue": "臺中國家歌劇院中劇院",
-   "priceMin": 600,
-   "priceMax": 1500,
-   "image": "https://s3.resource.opentix.life/upload/program/1795148518131dWfLbISuhY.jpeg",
-   "url": "https://www.opentix.life/event/2119987265943801857",
-   "firstSeen": "2026-11-24",
-   "status": "onsale"
-  },
-  {
    "id": "opentix:2127319771244560385",
    "source": "OPENTIX",
    "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
@@ -868,6 +868,23 @@
    "url": "https://www.opentix.life/event/2127319771244560385",
    "firstSeen": "2026-12-25",
    "status": "upcoming"
+  },
+  {
+   "id": "opentix:2119987265943801857",
+   "source": "OPENTIX",
+   "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
+   "kind": "舞台劇",
+   "listedAt": 1795492800000,
+   "saleStart": 1796097600000,
+   "showStart": 1807875000000,
+   "showEnd": 1808035200000,
+   "venue": "臺中國家歌劇院中劇院",
+   "priceMin": 600,
+   "priceMax": 1500,
+   "image": "https://s3.resource.opentix.life/upload/program/1795148518131dWfLbISuhY.jpeg",
+   "url": "https://www.opentix.life/event/2119987265943801857",
+   "firstSeen": "2026-11-24",
+   "status": "onsale"
   },
   {
    "id": "opentix:2123336407426465793",
