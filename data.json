@@ -1,24 +1,7 @@
 {
- "updated": 1798748867329,
+ "updated": 1798790347410,
  "count": 72,
  "items": [
-  {
-   "id": "opentix:2054505084713033728",
-   "source": "OPENTIX",
-   "title": "《神隱少女》舞台劇",
-   "kind": "舞台劇",
-   "listedAt": 1782691200000,
-   "saleStart": 1783054800000,
-   "showStart": 1798785000000,
-   "showEnd": 1801387800000,
-   "venue": "國家戲劇院",
-   "priceMin": 1800,
-   "priceMax": 10000,
-   "image": "https://s3.resource.opentix.life/upload/program/1782291487012RQ2fTlTn5J.jpeg",
-   "url": "https://www.opentix.life/event/2054505084713033728",
-   "firstSeen": null,
-   "status": "onsale"
-  },
   {
    "id": "opentix:2100923426582679553",
    "source": "OPENTIX",
@@ -50,6 +33,23 @@
    "priceMax": 2600,
    "image": "https://s3.resource.opentix.life/upload/program/1779796355016r2Wg7o5A0V.jpeg",
    "url": "https://www.opentix.life/event/2059243467760234496",
+   "firstSeen": null,
+   "status": "onsale"
+  },
+  {
+   "id": "opentix:2054505084713033728",
+   "source": "OPENTIX",
+   "title": "《神隱少女》舞台劇",
+   "kind": "舞台劇",
+   "listedAt": 1782691200000,
+   "saleStart": 1783054800000,
+   "showStart": 1798871400000,
+   "showEnd": 1801387800000,
+   "venue": "國家戲劇院",
+   "priceMin": 1800,
+   "priceMax": 10000,
+   "image": "https://s3.resource.opentix.life/upload/program/1782291487012RQ2fTlTn5J.jpeg",
+   "url": "https://www.opentix.life/event/2054505084713033728",
    "firstSeen": null,
    "status": "onsale"
   },
@@ -853,23 +853,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2127319771244560385",
-   "source": "OPENTIX",
-   "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
-   "kind": "舞台劇",
-   "listedAt": 1798171200000,
-   "saleStart": 1799035200000,
-   "showStart": 1807875000000,
-   "showEnd": 1808034000000,
-   "venue": "臺北表演藝術中心 藍盒子",
-   "priceMin": 1200,
-   "priceMax": 1200,
-   "image": "https://s3.resource.opentix.life/upload/program/1797848155954b3iZzGtGZC.jpeg",
-   "url": "https://www.opentix.life/event/2127319771244560385",
-   "firstSeen": "2026-12-25",
-   "status": "upcoming"
-  },
-  {
    "id": "opentix:2119987265943801857",
    "source": "OPENTIX",
    "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
@@ -885,6 +868,23 @@
    "url": "https://www.opentix.life/event/2119987265943801857",
    "firstSeen": "2026-11-24",
    "status": "onsale"
+  },
+  {
+   "id": "opentix:2127319771244560385",
+   "source": "OPENTIX",
+   "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
+   "kind": "舞台劇",
+   "listedAt": 1798171200000,
+   "saleStart": 1799035200000,
+   "showStart": 1807875000000,
+   "showEnd": 1808034000000,
+   "venue": "臺北表演藝術中心 藍盒子",
+   "priceMin": 1200,
+   "priceMax": 1200,
+   "image": "https://s3.resource.opentix.life/upload/program/1797848155954b3iZzGtGZC.jpeg",
+   "url": "https://www.opentix.life/event/2127319771244560385",
+   "firstSeen": "2026-12-25",
+   "status": "upcoming"
   },
   {
    "id": "opentix:2123336407426465793",
