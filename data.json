@@ -1,5 +1,5 @@
 {
- "updated": 1798875470928,
+ "updated": 1798916034024,
  "count": 72,
  "items": [
   {
@@ -9,7 +9,7 @@
    "kind": "舞台劇",
    "listedAt": 1790308800000,
    "saleStart": 1790308800000,
-   "showStart": 1798884000000,
+   "showStart": 1798950600000,
    "showEnd": 1799413800000,
    "venue": "西門紅樓二樓劇場",
    "priceMin": 2000,
@@ -26,7 +26,7 @@
    "kind": "音樂劇",
    "listedAt": 1793505600000,
    "saleStart": 1793505600000,
-   "showStart": 1798887600000,
+   "showStart": 1798957800000,
    "showEnd": 1798965000000,
    "venue": "臺中國家歌劇院中劇院",
    "priceMin": 400,
@@ -43,7 +43,7 @@
    "kind": "音樂劇",
    "listedAt": 1781496000000,
    "saleStart": 1781582400000,
-   "showStart": 1798889400000,
+   "showStart": 1798957800000,
    "showEnd": 1799570400000,
    "venue": "臺北市藝文推廣處城市舞台",
    "priceMin": 800,
@@ -60,7 +60,7 @@
    "kind": "舞台劇",
    "listedAt": 1782691200000,
    "saleStart": 1783054800000,
-   "showStart": 1798889400000,
+   "showStart": 1798957800000,
    "showEnd": 1801387800000,
    "venue": "國家戲劇院",
    "priceMin": 1800,
@@ -853,23 +853,6 @@
    "status": "onsale"
   },
   {
-   "id": "opentix:2127319771244560385",
-   "source": "OPENTIX",
-   "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
-   "kind": "舞台劇",
-   "listedAt": 1798171200000,
-   "saleStart": 1799035200000,
-   "showStart": 1807875000000,
-   "showEnd": 1808034000000,
-   "venue": "臺北表演藝術中心 藍盒子",
-   "priceMin": 1200,
-   "priceMax": 1200,
-   "image": "https://s3.resource.opentix.life/upload/program/1797848155954b3iZzGtGZC.jpeg",
-   "url": "https://www.opentix.life/event/2127319771244560385",
-   "firstSeen": "2026-12-25",
-   "status": "upcoming"
-  },
-  {
    "id": "opentix:2119987265943801857",
    "source": "OPENTIX",
    "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
@@ -885,6 +868,23 @@
    "url": "https://www.opentix.life/event/2119987265943801857",
    "firstSeen": "2026-11-24",
    "status": "onsale"
+  },
+  {
+   "id": "opentix:2127319771244560385",
+   "source": "OPENTIX",
+   "title": "2027北藝嚴選：窮劇場《死亡紀事》(大叔版)",
+   "kind": "舞台劇",
+   "listedAt": 1798171200000,
+   "saleStart": 1799035200000,
+   "showStart": 1807875000000,
+   "showEnd": 1808034000000,
+   "venue": "臺北表演藝術中心 藍盒子",
+   "priceMin": 1200,
+   "priceMax": 1200,
+   "image": "https://s3.resource.opentix.life/upload/program/1797848155954b3iZzGtGZC.jpeg",
+   "url": "https://www.opentix.life/event/2127319771244560385",
+   "firstSeen": "2026-12-25",
+   "status": "upcoming"
   },
   {
    "id": "opentix:2123336407426465793",
